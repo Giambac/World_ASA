@@ -1,0 +1,3 @@
+[submodule "OpenFrontIO-ref"]
+	path = OpenFrontIO-ref
+	url = https://github.com/openfrontio/OpenFrontIO.git

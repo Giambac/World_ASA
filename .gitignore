@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Runtime output
+logs/
+*.log
+
+# Claude Code local config
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
